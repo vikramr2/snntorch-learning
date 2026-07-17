@@ -1,3 +1,6 @@
 [submodule "hands-on-session-snntorch-230302"]
 	path = hands-on-session-snntorch-230302
 	url = https://github.com/open-neuromorphic/hands-on-session-snntorch-230302.git
+[submodule "brian-stdp-mnist"]
+	path = brian-stdp-mnist
+	url = https://github.com/201528014227051/brian-stdp-mnist.git
