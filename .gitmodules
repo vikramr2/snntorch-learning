@@ -1,0 +1,3 @@
+[submodule "hands-on-session-snntorch-230302"]
+	path = hands-on-session-snntorch-230302
+	url = https://github.com/open-neuromorphic/hands-on-session-snntorch-230302.git

@@ -1,0 +1,6 @@
+snntorch
+torch
+numpy
+matplotlib
+jupyter
+ipykernel
